@@ -3,7 +3,7 @@
   font-family: "Segoe UI", Arial, sans-serif;
   line-height: 1.5;
   color: #1d2624;
-  background: #0e3b2d;
+  background: #BA0C2F;
 }
 
 * {
@@ -13,9 +13,7 @@
 body {
   min-height: 100vh;
   margin: 0;
-  background:
-    radial-gradient(circle at 20% 15%, rgba(60, 220, 165, 0.45), transparent 30%),
-    linear-gradient(135deg, #1de9b6 0%, #00c853 46%, #0d3820 100%);
+  background: #BA0C2F;
 }
 
 button,
