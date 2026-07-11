@@ -39,7 +39,8 @@ async function sha256Hex(value) {
 }
 
 async function generateHash() {
-  currentHash = await sha256Hex(inputText.value);
+  const normalizedInput = inputText.value.replace(/ +$/, "");
+  currentHash = await sha256Hex(normalizedInput);
   outputHash.textContent = formatHash(currentHash);
   outputHash.classList.remove("placeholder");
   copyBtn.hidden = false;
