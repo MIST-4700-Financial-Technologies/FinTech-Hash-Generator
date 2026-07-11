@@ -4,9 +4,27 @@ const outputHash = document.querySelector("#outputHash");
 const statusMessage = document.querySelector("#statusMessage");
 const clearBtn = document.querySelector("#clearBtn");
 const copyBtn = document.querySelector("#copyBtn");
+const lastUpdated = document.querySelector("#lastUpdated");
 
 let currentHash = "";
 
+function showLastUpdated() {
+  const timestamp = window.BUILD_INFO?.lastUpdated;
+
+  if (!timestamp) {
+    lastUpdated.textContent = "Last updated: unavailable";
+    return;
+  }
+
+  const updatedAt = new Date(timestamp);
+  lastUpdated.textContent = `Last updated: ${updatedAt.toLocaleString([], {
+    year: "numeric",
+    month: "long",
+    day: "numeric",
+    hour: "numeric",
+    minute: "2-digit",
+  })}`;
+}
 function formatHash(hash) {
   const midpoint = Math.ceil(hash.length / 2);
   return `${hash.slice(0, midpoint)}\n${hash.slice(midpoint)}`;
@@ -68,5 +86,6 @@ clearBtn.addEventListener("click", clearAll);
 copyBtn.addEventListener("click", copyToClipboard);
 
 window.addEventListener("load", () => {
+  showLastUpdated();
   inputText.focus();
 });

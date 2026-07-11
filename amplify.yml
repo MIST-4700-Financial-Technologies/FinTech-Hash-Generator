@@ -1,0 +1,14 @@
+version: 1
+frontend:
+  phases:
+    build:
+      commands:
+        - DATE=$(git log -1 --format=%cI)
+        - COMMIT=${AWS_COMMIT_ID:-$(git rev-parse --short HEAD)}
+        - printf "window.BUILD_INFO = {lastUpdated:'%s',commit:'%s'};\n" "$DATE" "$COMMIT" > build-info.js
+  artifacts:
+    baseDirectory: .
+    files:
+      - '**/*'
+  cache:
+    paths: []
