@@ -66,8 +66,16 @@ h1 {
 .subtitle {
   max-width: 42rem;
   margin-inline: auto;
-  margin-bottom: 0;
+  margin-bottom: 6px;
   color: #4a5b57;
+}
+
+.last-updated {
+  margin-bottom: 0;
+  color: #66736f;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-align: center;
 }
 
 .hash-form {
