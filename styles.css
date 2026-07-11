@@ -58,17 +58,11 @@ p {
 
 h1 {
   margin-bottom: 8px;
-  color: #007c54;
+  color: #000;
   font-size: clamp(2rem, 6vw, 2.7rem);
   line-height: 1.05;
 }
 
-.subtitle {
-  max-width: 42rem;
-  margin-inline: auto;
-  margin-bottom: 6px;
-  color: #4a5b57;
-}
 
 .last-updated {
   margin-bottom: 0;
@@ -124,20 +118,20 @@ button {
 
 .primary {
   color: #fff;
-  background: #008f5d;
+  background: #000;
 }
 
 .primary:hover {
-  background: #00a86b;
+  background: #222;
 }
 
 .secondary {
-  color: #0f3a31;
-  background: #d7f4ea;
+  color: #fff;
+  background: #000;
 }
 
 .secondary:hover {
-  background: #c4eadf;
+  background: #222;
 }
 
 .status {
@@ -148,15 +142,11 @@ button {
   text-align: center;
 }
 
-.output-section,
-.exercise-note {
+.output-section {
+  padding: 18px;
   border: 1px solid #d5e1dc;
   border-radius: 8px;
   background: #f8fbfa;
-}
-
-.output-section {
-  padding: 18px;
 }
 
 .output-header {
@@ -167,8 +157,7 @@ button {
   margin-bottom: 10px;
 }
 
-.output-header h2,
-.exercise-note h2 {
+.output-header h2 {
   margin-bottom: 0;
   color: #223531;
   font-size: 1rem;
@@ -201,15 +190,6 @@ button {
   font-style: italic;
 }
 
-.exercise-note {
-  margin-top: 16px;
-  padding: 16px 18px;
-}
-
-.exercise-note p {
-  margin: 8px 0 0;
-  color: #4a5b57;
-}
 
 @media (max-width: 620px) {
   .actions {

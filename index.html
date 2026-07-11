@@ -12,13 +12,12 @@
         <div class="title-block">
           <p class="eyebrow">FinTech Mining Exercise</p>
           <h1 id="app-title">SHA-256 Hash Generator</h1>
-          <p class="subtitle">Enter text, a number, or a number plus nonce to see its cryptographic hash.</p>
           <p class="last-updated" id="lastUpdated">Last updated: loading...</p>
         </div>
 
         <form id="hashForm" class="hash-form">
           <label for="inputText">Input text</label>
-          <textarea id="inputText" name="inputText" spellcheck="false" placeholder="Try a number from 1 to 50, then add a nonce..."></textarea>
+          <textarea id="inputText" name="inputText" spellcheck="false"></textarea>
 
           <div class="actions">
             <button class="primary" type="submit">Show Hash Value</button>
@@ -35,11 +34,6 @@
             <span>SHA-256</span>
           </div>
           <output class="hash-output placeholder" id="outputHash">Hash will appear here...</output>
-        </section>
-
-        <section class="exercise-note" aria-labelledby="exercise-title">
-          <h2 id="exercise-title">Classroom Prompt</h2>
-          <p>Mine by changing the input nonce until the hash matches the target pattern your instructor gives you.</p>
         </section>
       </section>
     </main>
